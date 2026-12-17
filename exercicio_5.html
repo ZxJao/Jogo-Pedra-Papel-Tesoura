@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo: Pedra, Papel, Tesoura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Pedra, Papel, Tesoura</h1>
+        <p class="subtitle">Desafie o computador</p>
+
+        <div class="placar">
+            <div class="placar-item">
+                <div class="placar-numero" id="vitoriasJogador">0</div>
+                <div class="placar-label">Você</div>
+            </div>
+            <div class="placar-item">
+                <div class="placar-numero" id="empates">0</div>
+                <div class="placar-label">Empates</div>
+            </div>
+            <div class="placar-item">
+                <div class="placar-numero" id="vitoriasComputador">0</div>
+                <div class="placar-label">Computador</div>
+            </div>
+        </div>
+
+        <div class="jogo-container">
+            <label class="escolha-label">Escolha sua jogada:</label>
+
+            <div class="opcoes">
+                <button class="btn-opcao" id="btnPedra" onclick="selecionarOpcao('pedra')">
+                    ✊
+                </button>
+                <button class="btn-opcao" id="btnPapel" onclick="selecionarOpcao('papel')">
+                    ✋
+                </button>
+                <button class="btn-opcao" id="btnTesoura" onclick="selecionarOpcao('tesoura')">
+                    ✌️
+                </button>
+            </div>
+
+            <button class="btn-jogar" id="btnJogar" disabled>
+                Jogar
+            </button>
+
+            <div class="resultado" id="resultado">
+                <div class="resultado-texto" id="mensagemResultado">Resultado</div>
+                <div class="resultado-detalhes" id="detalhesResultado">Detalhes</div>
+                
+                <div class="jogadas">
+                    <div class="jogada-item">
+                        <div id="suaJogada">-</div>
+                        <div class="jogada-label">Você</div>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="jogada-item">
+                        <div id="jogadaComputador">-</div>
+                        <div class="jogada-label">Computador</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="btn-resetar" id="btnResetar" onclick="resetarJogo()">
+            Resetar Placar
+        </button>
+
+        <div class="info-box">
+            <strong>💡 Como Jogar:</strong><br>
+            1️ - Escolha pedra, papel ou tesoura<br>
+            2️ - Clique em "Jogar"<br>
+            3️ - Veja o resultado<br>
+            4️ - Jogue quantas vezes quiser!
+        </div>
+    </div>
+
+    <script src="exercicio_5.js"></script>
+</body>
+</html>
